@@ -32,4 +32,12 @@ octoPrintPrinterSDRelease();
 
 octoPrintGetPrinterBed();
 
+octoPrintJobStart();
+
+octoPrintJobCancel();
+
+octoPrintJobRestart();
+
+octoPrintJobPauseResume();
+
 octoPrintPrinterCommand(char* gcodeCommand);
